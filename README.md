@@ -1,0 +1,2 @@
+This is the Interface of the color picker app for react Exercise 2 day 4
+<img width="942" height="895" alt="Image" src="https://github.com/user-attachments/assets/a5cee803-9c65-4576-ac83-58ce42ff3164" />
